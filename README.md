@@ -9,19 +9,17 @@ activarla y tarda un poco en abrir.
 
 **Estado: MVP revisado.** El cálculo y la interfaz están implementados y probados.
 
-**Cómo se revisó.** Claude hizo la especificación, el código y los cálculos de control. El 30-12-2026, ChatGPT auditó cuatro
-versiones con cálculos propios. Las tres primeras tenían errores, que se corrigieron con pruebas de regresión. La cuarta
-quedó apta: reprodujo los estados, los movimientos y las cifras de red de la demo. Después se agregaron los archivos de
-ejemplo, el aviso de confidencialidad y los ajustes para teléfono; las fórmulas no cambiaron.
+Definición del problema, criterios operacionales y dirección del proyecto: Juan Roco. Desarrollo asistido por Claude y
+auditoría independiente mediante ChatGPT, con cálculos propios y pruebas de regresión.
 
-Dos observaciones quedaron aceptadas porque no afectan estados ni traslados:
+Dos observaciones de la auditoría quedaron aceptadas porque no afectan estados ni traslados:
 
 - El orden de las tablas resumen usa faltantes redondeados a seis decimales, así que puede haber empates entre valores casi
   iguales.
 - Cada cantidad pasa por un número de coma flotante al leerse. Dentro del máximo y los seis decimales admitidos no se pierde
   precisión.
 
-La revisión no incluyó pruebas de carga, de uso simultáneo ni de despliegue público.
+La auditoría no incluyó pruebas de carga, de uso simultáneo ni de despliegue público.
 
 ## Ejecutar la aplicación
 
