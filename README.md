@@ -2,6 +2,9 @@
 
 Aplicación para detectar riesgo de quiebre y posible sobrestock a partir de dos archivos CSV: inventario y demanda.
 
+**[Abrir la demo](https://stock-health-monitor.streamlit.app)**, sin instalar nada. Si lleva horas sin visitas, muestra un botón para
+activarla y tarda un poco en abrir.
+
 ![Vista ejecutiva con los datos de demostración](docs/imagenes/vista-ejecutiva.png)
 
 **Estado: MVP revisado.** El cálculo y la interfaz están implementados y probados.
