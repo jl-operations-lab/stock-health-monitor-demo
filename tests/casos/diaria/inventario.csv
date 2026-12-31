@@ -1,0 +1,4 @@
+sku,ubicacion,fecha_corte,stock_fisico,stock_comprometido,en_transito,lead_time_dias
+D1,BOD1,2024-04-14,140,0,0,14
+D2,BOD1,2024-04-14,300,0,0,14
+D3,BOD1,2024-04-14,300,0,0,14

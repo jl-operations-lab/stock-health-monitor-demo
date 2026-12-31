@@ -1,0 +1,4 @@
+sku,ubicacion,estado,demanda_diaria,disponible,posicion,faltante,exceso,confianza,motivos,prioridad
+D1,BOD1,Riesgo alto,10,140,140,70,0,alta,,1
+D2,BOD1,Datos insuficientes,,,,,,,,
+D3,BOD1,Normal,10,300,300,0,0,baja,historia corta,

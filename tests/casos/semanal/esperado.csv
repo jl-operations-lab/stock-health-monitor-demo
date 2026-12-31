@@ -1,0 +1,29 @@
+sku,ubicacion,estado,demanda_diaria,disponible,posicion,faltante,exceso,confianza,motivos,prioridad
+A,BOD1,Riesgo alto,10,80,80,130,0,alta,,4
+AA,BOD1,Sin disponible,10,-20,-20,230,0,alta,,1
+AB,BOD1,Sin demanda reciente,0,0,0,0,0,,,
+AD,BOD1,Normal,10,300,300,0,0,baja,demanda intermitente,
+B,BOD1,Riesgo alto,10,140,140,70,0,alta,,6
+C,BOD1,Riesgo medio,10,180,180,30,0,alta,,7
+D,BOD1,Depende del tránsito,10,120,320,0,0,alta,,9
+E,BOD1,Normal,10,300,300,0,0,alta,,
+F,BOD1,Normal,10,510,510,0,0,alta,,
+G,BOD1,Posible sobrestock,10,800,800,0,290,alta,,
+H,BOD1,Sin disponible,10,0,100,110,0,alta,,3
+I,BOD1,Sin demanda reciente,0,50,50,0,50,,,
+J,BOD1,Datos insuficientes,,,,,,,,
+K,BOD1,Riesgo alto,6.5,60,60,76.5,0,alta,,5
+L,BOD1,Riesgo medio,10,210,210,0,0,alta,,8
+M,BOD1,Normal,10,211,211,0,0,alta,,
+N,BOD1,Posible sobrestock,10,511,511,0,1,alta,,
+O,BOD1,Sin disponible,10,0,0,210,0,alta,,2
+P,BOD1,Datos insuficientes,,,,,,,,
+Q,BOD1,Normal,10,300,300,0,0,baja,historia corta,
+R,BOD1,Normal,10,300,300,0,0,baja,demanda intermitente,
+S,BOD1,Normal,10,300,300,0,0,baja,demanda cambiante,
+T,BOD1,Normal,10,300,300,0,0,baja,muchos quiebres,
+U,BOD1,Normal,10,300,300,0,0,alta,,
+V,BOD1,Datos insuficientes,,,,,,,,
+W,BOD1,Datos insuficientes,,,,,,,,
+X,BOD1,Datos insuficientes,,,,,,,,
+Y,BOD1,Datos insuficientes,,,,,,,,

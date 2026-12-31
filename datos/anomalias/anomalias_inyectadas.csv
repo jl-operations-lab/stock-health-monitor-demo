@@ -1,0 +1,9 @@
+sku,tienda,problema
+268,60,lead time vacío
+63,61,lead time cero
+55,64,lead time no numérico
+109,60,stock negativo
+126,0,demanda negativa
+264,61,período repetido en demanda
+22,62,sin registros de demanda
+155,61,fila repetida en inventario

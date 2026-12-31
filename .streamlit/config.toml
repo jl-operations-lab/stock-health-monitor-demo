@@ -1,0 +1,21 @@
+[server]
+# En MB. Un archivo de 27 MB ocupó unos 900 MB de memoria, y la demo pública solo tiene 690 MB asegurados.
+maxUploadSize = 10
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#1757ac"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f6f8"
+textColor = "#191919"
+
+[client]
+toolbarMode = "viewer"
+
+# Oculta los mensajes de bienvenida de Streamlit y su aviso para instalar complementos de agentes.
+[logger]
+hideWelcomeMessage = true
